@@ -1,0 +1,84 @@
+<!DO3TYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consumindo API</title>
+
+    <link rel="stylesheet" href="../CSS/dolar.css">
+
+    <script src="../JS/dolar.js" defer></script>
+</head>
+
+<body>
+
+    <h1>Exibir Endereço</h1>
+
+    <label for="code">Code</label>
+    <input type="text" id="code" placeholder="Ex:USD"><br>
+    <button onclick="consumirAPI()">Consultar</button>
+    <hr>
+
+    <label for="codein">Codein</label>
+    <input type="text" id="codein" placeholder="Ex:BRL" readonly><br>
+
+    <label for="name">name</label>
+    <input type="text" id="name" placeholder="Dólar Americano/Real Brasileiro" readonly><br>
+
+    <label for="high">high</label>
+    <input type="text" id="high" placeholder="4.9452" readonly><br>
+
+    <label for="low">Low</label>
+    <input type="text" id="low" placeholder="4.8885" readonly><br>
+
+    <label for="varBid">uf</label>
+    <input type="text" id="varBid" placeholder="-0.03181" readonly><br>
+
+    <label for="pctChange">pctChange</label>
+    <input type="text" id="pctChange" placeholder="-0.643674" readonly><br>
+
+    <label for="bid">bid</label>
+    <input type="text" id="bid" placeholder="4.9101" readonly><br>
+
+    <label for="ask">ask</label>
+    <input type="text" id="ask" placeholder="4.9131" readonly><br>
+
+    <label for="timestamp">timestamp</label>
+    <input type="text" id="timestamp" placeholder="1778267621" readonly><br>
+
+    <label for="create_date">create_date</label>
+    <input type="text" id="create_date" placeholder="2026-05-08 16:13:41" readonly><br>
+    
+    <h2>Real para Dólar</h2>
+
+    <label>Valor em Real</label>
+    <input type="number" id="real">
+
+    <button onclick="realParaDolar()">
+        Converter
+    </button>
+
+    <input type="text" id="resultadoDolar" readonly>
+
+    <hr>
+
+    <h2>Dólar para Real</h2>
+
+    <label>Valor em Dólar</label>
+    <input type="number" id="dolar">
+
+    <button onclick="dolarParaReal()">
+        Converter
+    </button>
+
+    <input type="text" id="resultadoReal" readonly>
+
+   
+ 
+
+
+
+</body>
+
+</html>
